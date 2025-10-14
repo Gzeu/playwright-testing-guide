@@ -1,0 +1,233 @@
+{
+  "users": {
+    "admin": {
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "administrator",
+      "firstName": "Admin",
+      "lastName": "User",
+      "phone": "+40741234567"
+    },
+    "regular": {
+      "email": "user@test.com",
+      "password": "user123",
+      "role": "user",
+      "firstName": "Regular",
+      "lastName": "User",
+      "phone": "+40747654321"
+    },
+    "developer": {
+      "email": "dev@test.com",
+      "password": "dev123",
+      "role": "developer",
+      "firstName": "Dev",
+      "lastName": "User",
+      "phone": "+40745555555"
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Test Product 1",
+      "price": 99.99,
+      "category": "electronics",
+      "description": "Descriere produs test",
+      "stock": 50
+    },
+    {
+      "id": 2,
+      "name": "Test Product 2",
+      "price": 149.99,
+      "category": "software",
+      "description": "Alt produs pentru testare",
+      "stock": 25
+    }
+  ],
+  "cryptoData": {
+    "wallets": {
+      "ethereum": {
+        "address": "0x742d35Cc6634C0532925a3b8D098408e9179b7e2",
+        "balance": "1.5",
+        "currency": "ETH"
+      },
+      "multiversx": {
+        "address": "erd1qyu5wthldzr8wx5c9ucg8kjagg0jfs53s8nr3zpz3hypefsdd8ssycr6th",
+        "balance": "1000",
+        "currency": "EGLD"
+      }
+    },
+    "tokens": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 45000,
+        "change24h": 2.5
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 2800,
+        "change24h": -1.2
+      },
+      {
+        "symbol": "EGLD",
+        "name": "MultiversX",
+        "price": 35,
+        "change24h": 5.7
+      }
+    ]
+  },
+  "apiResponses": {
+    "success": {
+      "status": "success",
+      "message": "Operation completed successfully",
+      "data": {}
+    },
+    "error": {
+      "status": "error",
+      "message": "Something went wrong",
+      "code": 500
+    },
+    "unauthorized": {
+      "status": "error",
+      "message": "Unauthorized access",
+      "code": 401
+    },
+    "notFound": {
+      "status": "error",
+      "message": "Resource not found",
+      "code": 404
+    },
+    "validation": {
+      "status": "error",
+      "message": "Validation failed",
+      "code": 422,
+      "errors": {
+        "email": ["Email is required"],
+        "password": ["Password must be at least 8 characters"]
+      }
+    }
+  },
+  "forms": {
+    "contact": {
+      "valid": {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "subject": "Test Message",
+        "message": "Acesta este un mesaj de test pentru formularul de contact."
+      },
+      "invalid": {
+        "name": "",
+        "email": "invalid-email",
+        "subject": "",
+        "message": ""
+      }
+    },
+    "registration": {
+      "valid": {
+        "firstName": "Test",
+        "lastName": "User",
+        "email": "test.user@example.com",
+        "password": "SecurePassword123!",
+        "confirmPassword": "SecurePassword123!",
+        "terms": true
+      },
+      "invalid": {
+        "firstName": "",
+        "lastName": "",
+        "email": "invalid",
+        "password": "123",
+        "confirmPassword": "different",
+        "terms": false
+      }
+    }
+  },
+  "gameData": {
+    "characters": [
+      {
+        "name": "TestHero",
+        "class": "warrior",
+        "level": 1,
+        "health": 100,
+        "mana": 50
+      },
+      {
+        "name": "TestMage",
+        "class": "mage",
+        "level": 1,
+        "health": 80,
+        "mana": 100
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "name": "Sword of Testing",
+        "type": "weapon",
+        "rarity": "common",
+        "damage": 10
+      },
+      {
+        "id": 2,
+        "name": "Magic Staff",
+        "type": "weapon",
+        "rarity": "rare",
+        "damage": 15
+      }
+    ]
+  },
+  "devopsData": {
+    "projects": [
+      {
+        "name": "Test Project 1",
+        "repository": "https://github.com/test/project1",
+        "status": "active",
+        "lastDeployment": "2025-10-14T00:00:00Z"
+      },
+      {
+        "name": "Test Project 2",
+        "repository": "https://github.com/test/project2",
+        "status": "maintenance",
+        "lastDeployment": "2025-10-13T12:00:00Z"
+      }
+    ],
+    "metrics": {
+      "uptime": 99.9,
+      "responseTime": 120,
+      "errorRate": 0.01,
+      "throughput": 1000
+    }
+  },
+  "urls": {
+    "local": {
+      "frontend": "http://localhost:3000",
+      "backend": "http://localhost:8000",
+      "api": "http://localhost:8000/api"
+    },
+    "staging": {
+      "frontend": "https://staging.example.com",
+      "backend": "https://api-staging.example.com",
+      "api": "https://api-staging.example.com/api"
+    },
+    "production": {
+      "frontend": "https://example.com",
+      "backend": "https://api.example.com",
+      "api": "https://api.example.com/api"
+    }
+  },
+  "browsers": {
+    "desktop": {
+      "chrome": { "width": 1920, "height": 1080 },
+      "firefox": { "width": 1920, "height": 1080 },
+      "safari": { "width": 1920, "height": 1080 }
+    },
+    "tablet": {
+      "ipad": { "width": 1024, "height": 768 },
+      "android_tablet": { "width": 800, "height": 1280 }
+    },
+    "mobile": {
+      "iphone": { "width": 375, "height": 667 },
+      "android": { "width": 360, "height": 640 }
+    }
+  }
+}
