@@ -1,0 +1,51 @@
+{
+  "name": "playwright-testing-guide",
+  "version": "1.0.0",
+  "description": "🎭 Ghid Comprehensive Playwright - Template și instrucțiuni complete pentru testarea aplicațiilor din ecosistemul GitHub Gzeu",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project='Mobile Chrome' --project='Mobile Safari'",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install",
+    "install:deps": "playwright install-deps",
+    "codegen": "playwright codegen localhost:3000",
+    "trace": "playwright show-trace"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "e2e",
+    "automation",
+    "github",
+    "gzeu",
+    "web-testing"
+  ],
+  "author": "George Pricop <pricopgeorge@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gzeu/playwright-testing-guide.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gzeu/playwright-testing-guide/issues"
+  },
+  "homepage": "https://github.com/Gzeu/playwright-testing-guide#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "faker": "^6.6.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
