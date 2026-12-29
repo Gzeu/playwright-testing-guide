@@ -16,7 +16,8 @@
     "install:browsers": "playwright install",
     "install:deps": "playwright install-deps",
     "codegen": "playwright codegen localhost:3000",
-    "trace": "playwright show-trace"
+    "trace": "playwright show-trace",
+    "start": "node server.js"
   },
   "keywords": [
     "playwright",
